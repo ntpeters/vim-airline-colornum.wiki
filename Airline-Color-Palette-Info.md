@@ -1,6 +1,6 @@
 This page contains details regarding the color palettes used internally by vim-airline. Accessing these color palettes is how this plugin extracts the correct colors for setting the cursor line number.
 
-# Airline Color Palette Legend:
+### Airline Color Palette Legend:
     {
         <mode-key>:
             {
@@ -8,7 +8,7 @@ This page contains details regarding the color palettes used internally by vim-a
             }
     }
  
-# Example Airline Color Palette:
+### Example Airline Color Palette:
     {
         'accents':
             {
